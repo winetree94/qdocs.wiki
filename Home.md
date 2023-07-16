@@ -1,4 +1,4 @@
-## Project Purpose
+# Project Purpose
 
 > **The Queue** 는 애니메이션에 특화된 프레젠테이션 편집 도구입니다.
 >
@@ -28,7 +28,7 @@ The Queue 는 이러한 애니메이션 관리 문제를 해결하기 위해 기
 
 ---
 
-## Target Users & Critical User Journeys
+# Target Users & Critical User Journeys
 
 > 프레젠테이션 도구와 영상 편집 도구의 중간을 원하는 사용자
 >
@@ -58,7 +58,7 @@ The Queue 이러한 수요의 사용자 층을 목표로 합니다. 복잡한 �
 
 ---
 
-## Functional Requirements & Limitations
+# Functional Requirements & Limitations
 
 > 페이지가 아닌 장면을 기준으로 문서를 편집하며,
 기존 프레젠테이션 도구의 기능을 함께 포함합니다.
@@ -89,7 +89,7 @@ The Queue 이러한 수요의 사용자 층을 목표로 합니다. 복잡한 �
 
 ---
 
-## Deployment & Business Model
+# Deployment & Business Model
 
 현재의 프로젝트 목표는 제품을 상업화 하지 않고 app.diagram.net 처럼 장기적으로 발전 가능한 오픈소스 프로젝트로 성장시키는 것 입니다. 수익 없이 목표를 달성하기 위해서 프로젝트는 별도의 백엔드 서버를 두지 않고 Github Pages 의 무료 호스팅을 통해 배포됩니다.
 
@@ -102,7 +102,7 @@ The Queue 이러한 수요의 사용자 층을 목표로 합니다. 복잡한 �
 
 ---
 
-## Related Projects
+# Related Projects
 
 - Microsoft Powerpoint
 - Apple Keynote
