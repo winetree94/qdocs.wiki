@@ -1,7 +1,3 @@
-# The Queue
-
----
-
 ## Project Purpose
 
 > **The Queue** 는 애니메이션에 특화된 프레젠테이션 편집 도구입니다.
