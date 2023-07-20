@@ -32,3 +32,9 @@ ESLint 및 Prettier 의 정상 동작을 위해 아래의 extensions 가 필요�
 - store - Redux Store 구성 요소
 - model - 전역에서 사용되는 데이터 모델
 - styles - 여러 곳에서 import 하여 사용되는 shared style
+
+# Git Flow
+
+- develop 에서 즉시 커밋 또는 브랜치 분기 후 rebase merge 방식을 사용
+- 분기 후 최대한 빠른 시일내에 반영하여 서로간의 코드베이스 차이가 최소화되도록 유지
+- 당장 완료, 동작하지 않더라도 커밋을 권장합니다.
