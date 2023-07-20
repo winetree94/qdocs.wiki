@@ -33,6 +33,8 @@ ESLint 및 Prettier 의 정상 동작을 위해 아래의 extensions 가 필요�
 - model - 전역에서 사용되는 데이터 모델
 - styles - 여러 곳에서 import 하여 사용되는 shared style
 
+cdk, components 의 경우 현재 완전히 비즈니스 프리로 관리되지 못하고 있습니다. 최대한만 부탁드립니다.
+
 # Store Structure
 
 - history - Undo / Redo 를 위해 전체 상태의 clone
