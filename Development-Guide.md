@@ -33,6 +33,16 @@ ESLint 및 Prettier 의 정상 동작을 위해 아래의 extensions 가 필요�
 - model - 전역에서 사용되는 데이터 모델
 - styles - 여러 곳에서 import 하여 사용되는 shared style
 
+# Store Structure
+
+- history - Undo / Redo 를 위해 전체 상태의 clone
+- settings - 문서의 UI 상태를 관리 ( 패널 열림 여부, 프레젠테이션 모드 여부, 재생 등 )
+- preferences - 사용자 설정을 관리 ( 언어, 사용자 환경설정 등 )
+- document - 문서 정보를 관리
+- pages - 문서 내 페이지의 정보를 관리
+- objects - 문서 내 개체들의 정보를 관리
+- effects - 문서 내 개체들의 이펙트 정보를 관리
+
 # Git Flow
 
 - develop 에서 즉시 커밋 또는 브랜치 분기 후 rebase merge 방식을 사용
